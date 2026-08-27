@@ -31,11 +31,11 @@ INHERIT += "rm_work"
 BB_NUMBER_THREADS = "4"
 PARALLEL_MAKE = "-j4"
 
-bitbake silviolinux-image-xfce
+bitbake silviolinux-image
 
 # Minimal
 
-bitbake silviolinux-image-xfce-minimal
+bitbake silviolinux-image-minimal
 
 # Imagens Geradas Para 32-Bits
 build/tmp/deploy/images/genericx86/
