@@ -10,7 +10,7 @@ Welcome to the meta-silviolinuxos wiki!
 git clone -b scarthgap git://git.yoctoproject.org/poky/
 cd poky
 source oe-init-build-env
-git clone https://codeberg.org/SilvioRamalhoNeto/meta-silviolinux.git
+git clone https://github.com/SilvioLinuxOS/meta-silviolinuxos.git
 bitbake-layers add-layer ../meta-silviolinux
 nano ../build/conf/local.conf
 
